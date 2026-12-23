@@ -1,0 +1,2 @@
+export const metadata={title:"Ecommerce Order Platform",description:"Full-stack e-commerce inventory and order management — Next.js, PostgreSQL, Docker, Kubernetes, CI/CD"};
+export default function RootLayout({children}:{children:React.ReactNode}){return(<html lang="en"><body style={{margin:0,fontFamily:"Inter,system-ui,sans-serif",background:"#0b0f17",color:"#e8edf5"}}>{children}</body></html>);}
