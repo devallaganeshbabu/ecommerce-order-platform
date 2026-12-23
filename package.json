@@ -1,0 +1,27 @@
+{
+  "name": "ecommerce-order-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack e-commerce inventory & order management platform — Next.js, TypeScript, PostgreSQL, Prisma, Docker, Kubernetes, GitHub Actions CI/CD",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --test tests/*.test.js",
+    "db:generate": "prisma generate",
+    "db:push": "prisma db push",
+    "db:seed": "node prisma/seed.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "next": "^14.2.18",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "prisma": "^5.22.0",
+    "typescript": "^5.6.3",
+    "@types/node": "^20.16.13",
+    "@types/react": "^18.3.11"
+  }
+}
